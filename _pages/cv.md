@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-Work Experience
+Working Experience
 ======
 * 2025.10-present: Assistant Professor  - Beijing University of Agriculture, Beijing, China.
 * 2025.10-present: Affliated Researcher - Mid Sweden University, Sundsvall, Sweden.
@@ -35,7 +35,7 @@ Awards
 * 2025 Outstanding Reviewer                 - IEEE Transactions on Instrumentation and Measurement.
 * 2025 Outstanding Reviewer                 - Information Processing in Agriculture.
 
-Academic Service
+Academic Services
 ======
 * Associate Editor                          - IEEE Transactions on AgriFood Electronics. (since 2026)
 * Associate Editor                          - Information Processing in Agriculture. (since 2026)
@@ -43,7 +43,7 @@ Academic Service
 * Guest Topic Editor                        - Frontiers in Acoustics. (since 2026)
 * Guest Topic Editor                        - Frontiers in Plant Science. (since 2026) "From Environmental Perception to Scene Understanding: AI-Enabled Decision-Making for Intelligent Plant Protection"
 
-Conference Organization
+Conference Organizations
 ======  
 * Special Session Organizer                 - 2027 IEEE Sensors Applications Symposium, special session "Intelligent Acoustic Sensing for Nondestructive Evaluation and Testing: Advanced Methods, Systems, and Emerging Applications".
 * Special Session Organizer                 - 2027 IEEE International Instrumentation and Measurement Technology Conference, special session "AI-enabled NDE and SHM of Composite and Critical Structures".
@@ -52,7 +52,7 @@ Conference Organization
 * Session Chair                             - 2022 IEEE Sensors Applications Symposium, regular seesion "Novel Sensing Technologies".
 * Reviewer                                  - ACM Computing Surveys, IEEE T-IM, IEEE T-II, IEEE T-MM, IEEE Internet of Things Journal, IEEE Sensors Journal, Measurement, MSSP, ESWA, EAAI, RESS, IEEE SAS, IEEE I2MTC, SHM-An International Journal, Computers and Electronics in Agriculture, Information Processing in Agriculture and others.
 
-Membership
+Memberships
 ======
 * Senior Member                             - IEEE, IEEE Instrumentation and Measurement Society, IEEE Sensors Council.
 * Senior Member                             - Chinese Mechanical Engineering Society.
