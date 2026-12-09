@@ -27,7 +27,7 @@ Education
 
 Research Interests
 ======
-TinyML, On-device Training, Nondestructive Testing, Smart Sensing and Measurement Systems in Structural Health Monitoring, Smart Agriculture and Industrial Maintenance.
+EdgeAI/TinyML, On-device Training, Smart Sensing and Measurement Systems in Structural Health Monitoring, Smart Agriculture.
 
 Awards
 ======
@@ -35,12 +35,18 @@ Awards
 * 2025 Outstanding Reviewer                 - IEEE Transactions on Instrumentation and Measurement.
 * 2025 Outstanding Reviewer                 - Information Processing in Agriculture.
 
-Service and Leadership
+Academic Service
 ======
 * Associate Editor                          - IEEE Transactions on AgriFood Electronics. (since 2026)
 * Associate Editor                          - Information Processing in Agriculture. (since 2026)
 * Editorial Board Member                    - Scientific Reports. (since 2026)
 * Guest Topic Editor                        - Frontiers in Acoustics. (since 2026)
+* Guest Topic Editor                        - Frontiers in Plant Science. (since 2026) "From Environmental Perception to Scene Understanding: AI-Enabled Decision-Making for Intelligent Plant Protection"
+
+Conference Organization
+======  
+* Special Session Organizer                 - 2027 IEEE Sensors Applications Symposium, special session "Intelligent Acoustic Sensing for Nondestructive Evaluation and Testing: Advanced Methods, Systems, and Emerging Applications".
+* Special Session Organizer                 - 2027 IEEE International Instrumentation and Measurement Technology Conference, special session "AI-enabled NDE and SHM of Composite and Critical Structures".
 * Special Session Organizer                 - 2026 IEEE International Instrumentation and Measurement Technology Conference, special session "AI-Enhanced Measurement and Instrumentation Systems for Smart Agriculture".
 * Special Session Organizer & Session Chair - 2025 IEEE Sensors Applications Symposium, special session "Pushing Intelligence to the Edge: Advances in Low-Power AI and Near-Sensor Computing for Smart Systems".
 * Session Chair                             - 2022 IEEE Sensors Applications Symposium, regular seesion "Novel Sensing Technologies".
@@ -51,3 +57,7 @@ Membership
 * Senior Member                             - IEEE, IEEE Instrumentation and Measurement Society, IEEE Sensors Council.
 * Senior Member                             - Chinese Mechanical Engineering Society.
 * Member                                    - Chinese Association of Automation
+
+Grants
+======
+* 2025-2027 Beijing University of Agriculture – Research and Innovation Capacity Enhancement Program for Young Faculty "Research on Lightweight Weed-Recognition Models for Agricultural Robots and Their Edge Deployment"
