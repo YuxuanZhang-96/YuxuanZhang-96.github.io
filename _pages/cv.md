@@ -40,7 +40,6 @@ Academic Services
 * Associate Editor                          - IEEE Transactions on AgriFood Electronics. (since 2026)
 * Associate Editor                          - Information Processing in Agriculture. (since 2026)
 * Editorial Board Member                    - Scientific Reports. (since 2026)
-* Guest Topic Editor                        - Frontiers in Acoustics. (since 2026)
 * Guest Topic Editor                        - Frontiers in Plant Science. (since 2026) "From Environmental Perception to Scene Understanding: AI-Enabled Decision-Making for Intelligent Plant Protection"
 
 Conference Organizations
